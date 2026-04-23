@@ -1,0 +1,1 @@
+/home/hyby/Desktop/mygithub/ACCOFF/toolchain-sunxi-musl/toolchain/bin/arm-openwrt-linux-muslgnueabi-gcc -O3 -DNDEBUG -Wl,--gc-sections -Wl,-z,stack-size=10485760 CMakeFiles/HYACCOFF.dir/main/main.c.o -o HYACCOFF  -Wl,-Bstatic -Wl,--whole-archive -Wl,--no-whole-archive -Wl,-Bdynamic -lpthread -lrt -ldl -lm 
